@@ -6,8 +6,8 @@ const HomePage: React.FC = () => {
     <div className="text-center">
       <h1 className="text-4xl font-bold mb-6">Welcome to My Website 🌸</h1>
       <img
-        src="/home.jpg"
-        alt="Home"
+        src="/img.jpg"
+        alt="img"
         className="mx-auto rounded-2xl shadow-lg w-80 h-60 object-cover"
       />
       <p className="mt-4 text-lg">This is the home page built with Next.js 15.</p>
